@@ -1,0 +1,64 @@
+{
+  "name": "MOHAMMAD KHAJA AFZALUDDIN",
+  "role": "Computer Science Engineer",
+  "title": "Portfolio | Computer Science Engineer",
+  "about": [
+    "I'm a passionate Computer Science Engineering student with a strong foundation in software development and a keen interest in creating innovative solutions. My journey in technology has equipped me with expertise in various programming languages and web technologies.",
+    "I thrive on solving complex problems and turning ideas into reality through code. With a focus on clean, efficient, and scalable solutions, I'm always eager to learn new technologies and take on challenging projects."
+  ],
+  "stats": {
+    "projects": "6+",
+    "languages": "10+",
+    "certifications": "15+"
+  },
+  "education": {
+    "degree": "Bachelor of Technology",
+    "field": "Computer Science Engineering",
+    "institution": "SR UNIVERSITY",
+    "period": "2025 - 2028"
+  },
+  "skills": {
+    "Programming Languages": [
+      { "name": "C", "percent": "85%" },
+      { "name": "C++", "percent": "90%" },
+      { "name": "Java", "percent": "80%" },
+      { "name": "Python", "percent": "90%" },
+      { "name": ".NET", "percent": "88%" }
+    ],
+    "Web Technologies": [
+      { "name": "HTML5", "percent": "95%" },
+      { "name": "CSS3", "percent": "92%" },
+      { "name": "JavaScript", "percent": "88%" },
+      { "name": "React.js", "percent": "85%" },
+      { "name": "Angular.js", "percent": "80%" }
+    ],
+    "Tools & Technologies": ["Git", "GitHub", "VS Code", "Cursor", "Figma", "Google Colab"]
+  },
+  "projects": [
+    {
+      "title": "Sky Admin Dashboard",
+      "description": "An admin dashboard that streamlines e-commerce operations with centralized control over products, orders, and analytics.",
+      "tech": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "MediScan AI App",
+      "description": "MediScan AI is a machine-learning–based application for automated medical scan analysis and diagnostic support.",
+      "tech": ["JavaScript", "CSS", "HTML"]
+    },
+    {
+      "title": "Tourist safety app",
+      "description": "A mobile application that enhances tourist safety using real-time location tracking, SOS alerts, and emergency assistance features.",
+      "tech": ["JavaScript", "API", "CSS"]
+    },
+    {
+      "title": "Portfolio Website",
+      "description": "A modern, responsive portfolio website showcasing projects and skills with smooth animations.",
+      "tech": ["HTML", "CSS", "JavaScript"]
+    }
+  ],
+  "contact": {
+    "email": "your.email@example.com",
+    "social": ["GitHub", "LinkedIn"]
+  },
+  "footer": "© 2024 Your Name. All rights reserved."
+}
